@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 3</title>
+</head>
+<body>
+    <!-- HTML Form -->
+<form method="post" action="">
+    <fieldset>
+        <legend>Login</legend>
+        Username* <input type="text" name="username"><br><br>
+        Password* <input type="password" name="password"><br><br>
+    </fieldset>
+    <fieldset>
+        Gender* 
+        <input name="gender" type="radio" value="Male"> Male
+        <input name="gender" type="radio" value="Female"> Female
+    </fieldset>
+    <br>
+    <fieldset>
+        Programming Skill<br>
+        <input type="checkbox" name="programming_skill[]" value="Java"> Java
+        <input type="checkbox" name="programming_skill[]" value="C++" checked> C++ 
+        <input type="checkbox" name="programming_skill[]" value="C#"> C#
+    </fieldset>
+    <br>
+    <fieldset>
+        Fruit<br>
+        Choose a fruit: 
+        <select name="fruit">
+            <option value="Banana">Banana</option>
+            <option value="Apple">Apple</option>
+            <option value="Orange">Orange</option>
+        </select>
+    </fieldset>
+    <br>
+    <textarea rows="5" cols="23" name="comment" placeholder="Enter your comment here"></textarea><br><br>
+    <input type="submit" value="SEND">
+    <input type="reset" value="RESET">
+</form>
+</body>
+</html>
